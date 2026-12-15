@@ -6,9 +6,9 @@ return [
     'db' => [
         'host' => 'localhost',
         'port' => 3306,
-        'name' => 'u134026298_hor',
-        'user' => 'u134026298_hor',
-        'password' => 'Hor-1997',
+        'name' => 'x-x-x-x-x',
+        'user' => 'x-x-x-x-x',
+        'password' => 'x-x-x-x-x',
     ],
     // Management application
     'base_url' => null,
