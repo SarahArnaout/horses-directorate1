@@ -1,0 +1,39 @@
+
+    html,
+    body{
+        background:#fff !important;
+    }
+
+    .print-toolbar{
+        display:none !important;
+    }
+
+    .book{
+        padding:0 !important;
+    }
+
+    .page{
+        margin:0 !important;
+        box-shadow:none !important;
+    }
+
+    .horse-book-info{
+        border-left:1px solid #555 !important;
+        border-right:1px solid #555 !important;
+    }
+    .horse-book-info td{
+        border-left:0 !important;
+        border-right:0 !important;
+    }
+
+
+/* الفواصل العمودية داخل جدول معلومات الخيل مخفية، والإطار الخارجي يبقى أسود */
+.horse-book-info td{
+    border-left-color:#fff !important;
+    border-right-color:#fff !important;
+}
+.horse-book-info{
+    border-left:1px solid #555 !important;
+    border-right:1px solid #555 !important;
+}
+
